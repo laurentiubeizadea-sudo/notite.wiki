@@ -1,0 +1,1 @@
+[text][(url)][linux](https://github.com/laurentiubeizadea-sudo/notite/wiki/linux)
