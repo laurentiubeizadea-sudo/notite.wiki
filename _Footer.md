@@ -1,4 +1,4 @@
- Storage commands: 
+#  Storage commands: 
 
 fdisk // allows create, delete, modify partitions 
 
