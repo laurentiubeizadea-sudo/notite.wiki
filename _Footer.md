@@ -1,1 +1,4 @@
-[text][(url)][linux](https://github.com/laurentiubeizadea-sudo/notite/wiki/linux)
+Storage commands: 
+fdisk // allows create, delete, modify partitions 
+lsblk // shows hierarchy, sizes, mountpoints
+
